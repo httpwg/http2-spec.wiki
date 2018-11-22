@@ -77,6 +77,7 @@ name | language | version | role(s) | negotiation(s) | protocol id(s) | refer |
 [Vert.x](http://vertx.io/) | Java | | Client, Server | ALPN, Upgrade, direct | h2, h2c
 [WASD](http://wasd.vsm.com.au/) | C/OpenVMS | | Server | ALPN, Upgrade, direct | h2, h2c
 [Warp](http://hackage.haskell.org/package/warp) | Haskell | | Server | ALPN, direct |
+[Wget2 and libwget](https://gitlab.com/gnuwget/wget2) | C | | Client | ALPN? | ? (libnghttp2) 
 [Wireshark](https://bugs.wireshark.org/bugzilla/show_bug.cgi?id=9042) | C | | other | ALPN, NPN, Upgrade, direct |
 [WKWebView](https://developer.apple.com/library/ios/documentation/WebKit/Reference/WKWebView_Ref/) | Obj-C, Swift | | client | |
 [cashpack](https://github.com/Dridi/cashpack) | C | | HPACK | |
