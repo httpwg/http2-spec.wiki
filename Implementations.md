@@ -24,7 +24,7 @@ name | language | version | role(s) | negotiation(s) | protocol id(s) | refer |
 [E2 Systems PATH](http://www.e2-systems.co.uk) | C | | Client, Proxy, Server (Testing tool) | ALPN | h2
 [elixir-hpack](https://github.com/nesQuick/elixir-hpack) | Elixir | | HPACK |  | 
 [Ericsson MSP](EricssonMSP) | | | proxy | NPN, Upgrade, direct |  h2, h2-14, h2c, h2c-14
-[F5](F5)| C | | server, proxy | ALPN, NPN | h2-14 (11.6.0 HF2) h2 (upcoming release)
+[F5](F5)| C | | server, proxy | ALPN, NPN | h2 (from BIG-IPv12.0.0 onwards)
 [GFE](gfe) | C++ | | intermediary | ALPN, NPN | h2
 [HAProxy](http://www.haproxy.org/) | C | 1.8+ | intermediary | ALPN, NPN | h2 |
 [h2](https://github.com/carllerche/h2) | Rust | | client, server | | h2, h2c
