@@ -86,7 +86,7 @@ name | language | version | role(s) | negotiation(s) | protocol id(s) | refer |
 [firefly](https://github.com/hypercube1024/firefly) | Java | | Server, Client | ALPN, Upgrade | h2, h2c
 [heaphttpd](https://github.com/uplusware/heaphttpd) | C++ | | Server | ALPN, Upgrade | h2, h2c
 [HTTP-2-server](https://github.com/kape142/HTTP-2-server) | C# | 0.1.0| Server | ALPN, Upgrade | h2, h2c
-[http2_client](https://github.com/jamesnvc/http2_client) | Prolog | 1.0.0 | Client | ALPN | h2
+[http2_client](https://github.com/jamesnvc/http2_client) | Prolog |  | Client | ALPN | h2
 ## Older Implementations
 
 name | version | language | role(s) | negotiation(s) | protocol id(s) | refer
