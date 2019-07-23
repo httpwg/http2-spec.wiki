@@ -11,6 +11,7 @@ name | language | version | role(s) | negotiation(s) | protocol id(s) | refer |
 [Apache HttpComponents 5.0-beta1](https://hc.apache.org/) | Java | | client,server | ALPN, Upgrade, direct | h2
 [Apache Traffic Server v5.3.0](http://trafficserver.apache.org/) | C++ | | intermediary | ALPN, NPN | h2, h2-14
 [Apache Tomcat 8.5+](http://tomcat.apache.org/) | Java | | Server | ALPN, Upgrade, direct | h2, h2c
+[Armeria](https://line.github.io/armeria/) | Java | | client, server | ALPN, Upgrade, direct | h2, h2c
 [http4s-blaze](https://github.com/http4s/blaze) | Scala | | server | ALPN | h2, h2-14
 [Brocade Traffic Manager (formerly Riverbed/Zeus TM)](http://www.brocade.com/products/all/application-delivery-controllers/product-details/steelapp-traffic-manager/index.page) | C++ | | Server | ALPN, Upgrade, direct | h2, h2c
 [Chatterbox](https://github.com/joedevivo/chatterbox) | Erlang | | Server, Client | ALPN | h2
