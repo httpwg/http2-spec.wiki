@@ -54,6 +54,7 @@ name | language | version | role(s) | negotiation(s) | protocol id(s) | refer |
 [mod_h2](https://icing.github.io/mod_h2/) | C | | Server | ALPN, Upgrade, direct | h2, h2c
 [Mozilla Firefox](https://wiki.mozilla.org/Networking/http2) | C++ | 49 | client | ALPN, NPN | h2-15, h2-14, h2 | http://caniuse.com/#search=http2
 [Netty](http://netty.io/) | Java | | client, server | ALPN, NPN, Upgrade, direct | h2, h2c
+[Nimble Streamer](https://wmspanel.com/nimble) | C++ | 3.6.2-1 | server | ALPN | h2 | [Live HLS and MPEG-DASH only](https://blog.wmspanel.com/2019/11/http2-in-nimble-streamer.html)
 [nghttp2](https://nghttp2.org) | C | | client, server, intermediary | ALPN, NPN, Upgrade, direct | h2, h2-16, h2-14, h2c
 [Radware](https://www.radware.com/FastViewHTTP2/) | C++/C | | proxy, server | ALPN | h2
 [NGINX](https://www.nginx.com/blog/nginx-1-9-5/) | C | 1.9.5+ | server | ALPN, NPN, direct | h2, h2c | [Open Source NGINX 1.9.5 Released with HTTP/2 Support](https://www.nginx.com/blog/nginx-1-9-5/)
