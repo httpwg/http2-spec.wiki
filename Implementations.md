@@ -60,7 +60,7 @@ name | language | version | role(s) | negotiation(s) | protocol id(s) | refer |
 [NGINX](https://www.nginx.com/blog/nginx-1-9-5/) | C | 1.9.5+ | server | ALPN, NPN, direct | h2, h2c | [Open Source NGINX 1.9.5 Released with HTTP/2 Support](https://www.nginx.com/blog/nginx-1-9-5/)
 [Node.js](https://nodejs.org/api/http2.html) | Node.js | 8.4.0+ | server, client | ALPN, NPN, direct | h2, h2c
 [node-http2](https://github.com/molnarg/node-http2) | Node.js | | server, client | ALPN, NPN, direct | h2
-[node-spdy](https://github.com/indutny/node-spdy) | Node.js | | server, client | ALPN, NPN, direct | h2
+[node-spdy](https://github.com/indutny/node-spdy) | Node.js | | server, client | ALPN, NPN, direct | h2, h2c
 [nuster](https://github.com/jiangwenyuan/nuster) | C | 1.8+ | intermediary | ALPN, NPN | h2 |
 [OkHttp](https://github.com/square/okhttp) | Android, Java | | mock server, client | ALPN, NPN | h2
 [ocaml-h2](https://github.com/anmonteiro/ocaml-h2) | OCaml | | server, client | ALPN, Upgrade, direct    | h2, h2c
